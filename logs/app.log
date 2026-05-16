@@ -1,0 +1,140 @@
+2026-05-16 00:15:06.090 | INFO     | app.main:lifespan:37 - Stock RAG Bot başlatiliyor...
+2026-05-16 00:15:06.090 | INFO     | app.main:lifespan:38 - ChromaDB: localhost:8001 | Ollama: http://localhost:11434 | Model: qwen2.5:7b
+2026-05-16 00:15:06.091 | INFO     | app.main:lifespan:59 - Zamanlayici başlatildi — ingestion saati: 08:00 (Pzt-Cum)
+2026-05-16 00:15:06.413 | INFO     | app.main:lifespan:70 - Telegram bot polling başlatildi
+2026-05-16 00:15:23.086 | INFO     | app.ingestion.scrapers.ziraat_yatirim:fetch_historical_sabah_bulletins:904 - [ziraat_yatirim] Historical: 10 archive link(s) found
+2026-05-16 00:15:23.147 | INFO     | app.ingestion.scrapers.ziraat_yatirim:fetch_historical_sabah_bulletins:940 - [ziraat_yatirim] HTML archive https://www.ziraatbank.com.tr/tr/bankamiz/hakkimizda/ziraat-finans-grubu/yurt-ici-istirakler: 1 new doc(s)
+2026-05-16 00:15:28.627 | WARNING  | app.ingestion.scrapers.ziraat_yatirim:_parse_sabah_stratejisi:957 - [ziraat_yatirim] Sabah Stratejisi: içerik bloğu çok kisa veya bulunamadi (#ContentSection / .sub-page-content kontrol edin)
+2026-05-16 00:15:33.753 | WARNING  | app.ingestion.scrapers.ziraat_yatirim:_parse_sabah_stratejisi:957 - [ziraat_yatirim] Sabah Stratejisi: içerik bloğu çok kisa veya bulunamadi (#ContentSection / .sub-page-content kontrol edin)
+2026-05-16 00:15:38.078 | WARNING  | app.ingestion.scrapers.ziraat_yatirim:_parse_sabah_stratejisi:957 - [ziraat_yatirim] Sabah Stratejisi: içerik bloğu çok kisa veya bulunamadi (#ContentSection / .sub-page-content kontrol edin)
+2026-05-16 00:15:38.308 | INFO     | app.ingestion.scrapers.ziraat_yatirim:fetch_historical_sabah_bulletins:946 - [ziraat_yatirim] Historical fetch complete: 14 total doc(s) across 2 date(s)
+2026-05-16 00:15:38.311 | INFO     | app.ingestion.pipeline:run_historical_ingestion_pipeline:158 - [pipeline] Historical: 15 chunks from 14 documents (7 days)
+2026-05-16 00:15:40.349 | INFO     | app.vectorstore.client:get_chroma_client:24 - [chroma] Initializing HTTP client: localhost:8001
+2026-05-16 00:15:40.417 | INFO     | app.vectorstore.client:get_chroma_client:35 - [chroma] HTTP client ready
+2026-05-16 00:15:40.443 | INFO     | app.vectorstore.client:get_chroma_collection:60 - [chroma] Collection 'financial_bulletins_m3' ready — 0 documents
+2026-05-16 00:15:40.587 | INFO     | app.vectorstore.embeddings:_load_model:52 - [embeddings] Loading model: BAAI/bge-m3 (device=cuda)
+2026-05-16 00:18:27.141 | INFO     | app.vectorstore.embeddings:_load_model:54 - [embeddings] Model loaded — dim=1024, device=cuda
+2026-05-16 00:18:27.420 | INFO     | app.ingestion.pipeline:run_historical_ingestion_pipeline:168 - [pipeline] Historical done — upserted=15, skipped=0, errors=0
+2026-05-16 00:18:36.056 | INFO     | app.main:lifespan:74 - Kapatiliyor...
+2026-05-16 00:18:36.872 | INFO     | app.main:lifespan:79 - Kapatma tamamlandi
+2026-05-16 00:18:37.257 | INFO     | app.main:lifespan:37 - Stock RAG Bot başlatiliyor...
+2026-05-16 00:18:37.257 | INFO     | app.main:lifespan:38 - ChromaDB: localhost:8001 | Ollama: http://localhost:11434 | Model: qwen2.5:7b
+2026-05-16 00:18:37.258 | INFO     | app.main:lifespan:59 - Zamanlayici başlatildi — ingestion saati: 08:00 (Pzt-Cum)
+2026-05-16 00:18:37.586 | INFO     | app.main:lifespan:70 - Telegram bot polling başlatildi
+2026-05-16 00:18:47.220 | INFO     | app.main:lifespan:74 - Kapatiliyor...
+2026-05-16 00:18:47.411 | INFO     | app.main:lifespan:79 - Kapatma tamamlandi
+2026-05-16 00:19:37.077 | INFO     | app.main:lifespan:37 - Stock RAG Bot başlatiliyor...
+2026-05-16 00:19:37.077 | INFO     | app.main:lifespan:38 - ChromaDB: localhost:8001 | Ollama: http://localhost:11434 | Model: qwen2.5:7b
+2026-05-16 00:19:37.078 | INFO     | app.main:lifespan:59 - Zamanlayici başlatildi — ingestion saati: 08:00 (Pzt-Cum)
+2026-05-16 00:19:37.382 | INFO     | app.main:lifespan:70 - Telegram bot polling başlatildi
+2026-05-16 00:19:48.566 | INFO     | app.vectorstore.client:get_chroma_client:24 - [chroma] Initializing HTTP client: localhost:8001
+2026-05-16 00:19:48.613 | INFO     | app.vectorstore.client:get_chroma_client:35 - [chroma] HTTP client ready
+2026-05-16 00:19:48.617 | WARNING  | app.vectorstore.client:reset_collection:85 - [chroma] Collection 'financial_bulletins_m3' was reset
+2026-05-16 00:19:48.620 | INFO     | app.vectorstore.client:get_chroma_collection:60 - [chroma] Collection 'financial_bulletins_m3' ready — 0 documents
+2026-05-16 00:19:51.451 | INFO     | app.ingestion.scrapers.ziraat_yatirim:fetch_historical_sabah_bulletins:914 - [ziraat_yatirim] Historical: 8 archive link(s) found
+2026-05-16 00:19:53.812 | INFO     | app.ingestion.scrapers.ziraat_yatirim:fetch_historical_sabah_bulletins:950 - [ziraat_yatirim] HTML archive https://www.ziraatyatirim.com.tr/tr/news: 1 new doc(s)
+2026-05-16 00:19:56.368 | WARNING  | app.ingestion.scrapers.ziraat_yatirim:_parse_sabah_stratejisi:968 - [ziraat_yatirim] Sabah Stratejisi: içerik bloğu çok kisa veya bulunamadi (#ContentSection / .sub-page-content kontrol edin) — https://www.ziraatyatirim.com.tr/tr/genel-bilgilendirme-1
+2026-05-16 00:20:01.500 | WARNING  | app.ingestion.scrapers.ziraat_yatirim:_parse_sabah_stratejisi:968 - [ziraat_yatirim] Sabah Stratejisi: içerik bloğu çok kisa veya bulunamadi (#ContentSection / .sub-page-content kontrol edin) — https://www.ziraatyatirim.com.tr/tr/yonetim-kurulu
+2026-05-16 00:20:05.804 | WARNING  | app.ingestion.scrapers.ziraat_yatirim:_parse_sabah_stratejisi:968 - [ziraat_yatirim] Sabah Stratejisi: içerik bloğu çok kisa veya bulunamadi (#ContentSection / .sub-page-content kontrol edin) — https://www.ziraatyatirim.com.tr/tr/contact
+2026-05-16 00:20:06.052 | INFO     | app.ingestion.scrapers.ziraat_yatirim:fetch_historical_sabah_bulletins:956 - [ziraat_yatirim] Historical fetch complete: 14 total doc(s) across 2 date(s)
+2026-05-16 00:20:06.054 | INFO     | app.ingestion.pipeline:run_historical_ingestion_pipeline:158 - [pipeline] Historical: 14 chunks from 14 documents (7 days)
+2026-05-16 00:20:07.941 | INFO     | app.vectorstore.embeddings:_load_model:52 - [embeddings] Loading model: BAAI/bge-m3 (device=cuda)
+2026-05-16 00:20:10.643 | INFO     | app.vectorstore.embeddings:_load_model:54 - [embeddings] Model loaded — dim=1024, device=cuda
+2026-05-16 00:20:10.901 | INFO     | app.ingestion.pipeline:run_historical_ingestion_pipeline:168 - [pipeline] Historical done — upserted=14, skipped=0, errors=0
+2026-05-16 00:21:33.258 | INFO     | app.main:lifespan:74 - Kapatiliyor...
+2026-05-16 00:21:37.400 | INFO     | app.main:lifespan:79 - Kapatma tamamlandi
+2026-05-16 00:21:37.812 | INFO     | app.main:lifespan:37 - Stock RAG Bot başlatiliyor...
+2026-05-16 00:21:37.812 | INFO     | app.main:lifespan:38 - ChromaDB: localhost:8001 | Ollama: http://localhost:11434 | Model: qwen2.5:7b
+2026-05-16 00:21:37.812 | INFO     | app.main:lifespan:59 - Zamanlayici başlatildi — ingestion saati: 08:00 (Pzt-Cum)
+2026-05-16 00:21:38.125 | INFO     | app.main:lifespan:70 - Telegram bot polling başlatildi
+2026-05-16 00:21:40.233 | INFO     | app.main:lifespan:74 - Kapatiliyor...
+2026-05-16 00:21:43.416 | INFO     | app.main:lifespan:79 - Kapatma tamamlandi
+2026-05-16 00:30:02.470 | INFO     | app.main:lifespan:37 - Stock RAG Bot başlatiliyor...
+2026-05-16 00:30:02.470 | INFO     | app.main:lifespan:38 - ChromaDB: localhost:8001 | Ollama: http://localhost:11434 | Model: qwen2.5:7b
+2026-05-16 00:30:02.470 | INFO     | app.main:lifespan:59 - Zamanlayici başlatildi — ingestion saati: 08:00 (Pzt-Cum)
+2026-05-16 00:30:02.846 | INFO     | app.main:lifespan:70 - Telegram bot polling başlatildi
+2026-05-16 00:30:27.121 | INFO     | app.vectorstore.client:get_chroma_client:24 - [chroma] Initializing HTTP client: localhost:8001
+2026-05-16 00:30:27.168 | INFO     | app.vectorstore.client:get_chroma_client:35 - [chroma] HTTP client ready
+2026-05-16 00:30:27.170 | INFO     | app.vectorstore.client:get_chroma_collection:60 - [chroma] Collection 'financial_bulletins_m3' ready — 14 documents
+2026-05-16 00:30:27.174 | WARNING  | app.vectorstore.client:reset_collection:85 - [chroma] Collection 'financial_bulletins_m3' was reset
+2026-05-16 00:30:27.177 | INFO     | app.vectorstore.client:get_chroma_collection:60 - [chroma] Collection 'financial_bulletins_m3' ready — 0 documents
+2026-05-16 00:30:30.131 | INFO     | app.ingestion.scrapers.ziraat_yatirim:fetch_bulletins:326 - [ziraat_yatirim] Sabah Stratejisi: 13 document(s)
+2026-05-16 00:30:32.824 | INFO     | app.ingestion.scrapers.ziraat_yatirim:fetch_bulletins:337 - [ziraat_yatirim] Günlük Teknik Bülten: 1 document(s)
+2026-05-16 00:30:35.605 | INFO     | app.ingestion.scrapers.ziraat_yatirim:fetch_bulletins:348 - [ziraat_yatirim] Hisse Öneri Portföyü: 1 document(s)
+2026-05-16 00:30:38.302 | INFO     | app.ingestion.scrapers.ziraat_yatirim:fetch_bulletins:359 - [ziraat_yatirim] Haftalik Teknik Hisse Önerileri: 1 document(s)
+2026-05-16 00:30:38.302 | INFO     | app.ingestion.scrapers.base:safe_fetch_bulletins:111 - [ziraat_yatirim] Fetched 16 documents
+2026-05-16 00:30:38.303 | INFO     | app.ingestion.pipeline:_scrape_all:40 - [pipeline] Total raw documents scraped: 16
+2026-05-16 00:30:38.305 | INFO     | app.ingestion.pipeline:run_ingestion_pipeline:117 - [pipeline] Generated 17 chunks from 16 documents
+2026-05-16 00:30:40.246 | INFO     | app.vectorstore.embeddings:_load_model:52 - [embeddings] Loading model: BAAI/bge-m3 (device=cuda)
+2026-05-16 00:30:42.995 | INFO     | app.vectorstore.embeddings:_load_model:54 - [embeddings] Model loaded — dim=1024, device=cuda
+2026-05-16 00:30:43.276 | INFO     | app.ingestion.pipeline:run_ingestion_pipeline:125 - [pipeline] Done — upserted=17, skipped=0, errors=0
+2026-05-16 00:31:40.840 | INFO     | app.rag.chain:query_analysis:240 - [rag] query='Bugünkü Sabah Stratejisi bülteninde hangi şirket ve kurumlar' | stock=None | sabah_overview=True | chunks=16
+2026-05-16 00:32:18.504 | WARNING  | app.llm.client:parse_json_response:93 - [ollama] Could not parse JSON — returning raw text
+2026-05-16 00:33:42.703 | INFO     | app.main:lifespan:74 - Kapatiliyor...
+2026-05-16 00:33:45.896 | INFO     | app.main:lifespan:79 - Kapatma tamamlandi
+2026-05-16 00:33:46.189 | INFO     | app.main:lifespan:37 - Stock RAG Bot başlatiliyor...
+2026-05-16 00:33:46.189 | INFO     | app.main:lifespan:38 - ChromaDB: localhost:8001 | Ollama: http://localhost:11434 | Model: qwen2.5:7b
+2026-05-16 00:33:46.189 | INFO     | app.main:lifespan:59 - Zamanlayici başlatildi — ingestion saati: 08:00 (Pzt-Cum)
+2026-05-16 00:33:46.528 | INFO     | app.main:lifespan:70 - Telegram bot polling başlatildi
+2026-05-16 00:33:51.544 | INFO     | app.main:lifespan:74 - Kapatiliyor...
+2026-05-16 00:33:51.726 | INFO     | app.main:lifespan:79 - Kapatma tamamlandi
+2026-05-16 00:33:51.913 | INFO     | app.main:lifespan:37 - Stock RAG Bot başlatiliyor...
+2026-05-16 00:33:51.913 | INFO     | app.main:lifespan:38 - ChromaDB: localhost:8001 | Ollama: http://localhost:11434 | Model: qwen2.5:7b
+2026-05-16 00:33:51.914 | INFO     | app.main:lifespan:59 - Zamanlayici başlatildi — ingestion saati: 08:00 (Pzt-Cum)
+2026-05-16 00:33:52.220 | INFO     | app.main:lifespan:70 - Telegram bot polling başlatildi
+2026-05-16 00:34:11.877 | INFO     | app.vectorstore.client:get_chroma_client:24 - [chroma] Initializing HTTP client: localhost:8001
+2026-05-16 00:34:11.924 | INFO     | app.vectorstore.client:get_chroma_client:35 - [chroma] HTTP client ready
+2026-05-16 00:34:11.925 | INFO     | app.vectorstore.client:get_chroma_collection:60 - [chroma] Collection 'financial_bulletins_m3' ready — 17 documents
+2026-05-16 00:34:11.949 | INFO     | app.vectorstore.embeddings:_load_model:52 - [embeddings] Loading model: BAAI/bge-m3 (device=cuda)
+2026-05-16 00:34:14.708 | INFO     | app.vectorstore.embeddings:_load_model:54 - [embeddings] Model loaded — dim=1024, device=cuda
+2026-05-16 00:34:14.824 | INFO     | app.rag.chain:query_analysis:240 - [rag] query='Bugünkü Sabah Stratejisi bülteninde hangi şirket ve kurumlar' | stock=None | sabah_overview=True | chunks=16
+2026-05-16 00:34:40.031 | INFO     | app.rag.chain:query_analysis:240 - [rag] query='TURSG hissesi analiz öneri görünüm. TURSG için beklentiler, ' | stock=TURSG | sabah_overview=False | chunks=1
+2026-05-16 00:34:51.926 | INFO     | app.rag.chain:query_analysis:240 - [rag] query='tursg haftalık' | stock=None | sabah_overview=False | chunks=6
+2026-05-16 00:35:03.848 | INFO     | app.rag.chain:query_analysis:240 - [rag] query='tursg ile ilgili her şey' | stock=None | sabah_overview=False | chunks=6
+2026-05-16 00:35:14.740 | INFO     | app.rag.chain:query_analysis:240 - [rag] query='tursg haberler' | stock=None | sabah_overview=False | chunks=6
+2026-05-16 00:48:25.218 | INFO     | app.main:lifespan:74 - Kapatiliyor...
+2026-05-16 00:48:25.436 | INFO     | app.main:lifespan:79 - Kapatma tamamlandi
+2026-05-16 00:48:25.760 | INFO     | app.main:lifespan:37 - Stock RAG Bot başlatiliyor...
+2026-05-16 00:48:25.760 | INFO     | app.main:lifespan:38 - ChromaDB: localhost:8001 | Ollama: http://localhost:11434 | Model: qwen2.5:7b
+2026-05-16 00:48:25.760 | INFO     | app.main:lifespan:59 - Zamanlayici başlatildi — ingestion saati: 08:00 (Pzt-Cum)
+2026-05-16 00:48:26.080 | INFO     | app.main:lifespan:70 - Telegram bot polling başlatildi
+2026-05-16 00:48:32.194 | INFO     | app.main:lifespan:74 - Kapatiliyor...
+2026-05-16 00:48:32.398 | INFO     | app.main:lifespan:79 - Kapatma tamamlandi
+2026-05-16 00:48:32.591 | INFO     | app.main:lifespan:37 - Stock RAG Bot başlatiliyor...
+2026-05-16 00:48:32.591 | INFO     | app.main:lifespan:38 - ChromaDB: localhost:8001 | Ollama: http://localhost:11434 | Model: qwen2.5:7b
+2026-05-16 00:48:32.591 | INFO     | app.main:lifespan:59 - Zamanlayici başlatildi — ingestion saati: 08:00 (Pzt-Cum)
+2026-05-16 00:48:32.912 | INFO     | app.main:lifespan:70 - Telegram bot polling başlatildi
+2026-05-16 00:49:13.513 | INFO     | app.main:lifespan:74 - Kapatiliyor...
+2026-05-16 00:49:16.735 | INFO     | app.main:lifespan:79 - Kapatma tamamlandi
+2026-05-16 00:49:16.954 | INFO     | app.main:lifespan:37 - Stock RAG Bot başlatiliyor...
+2026-05-16 00:49:16.954 | INFO     | app.main:lifespan:38 - ChromaDB: localhost:8001 | Ollama: http://localhost:11434 | Model: qwen2.5:7b
+2026-05-16 00:49:16.954 | INFO     | app.main:lifespan:59 - Zamanlayici başlatildi — ingestion saati: 08:00 (Pzt-Cum)
+2026-05-16 00:49:17.278 | INFO     | app.main:lifespan:70 - Telegram bot polling başlatildi
+2026-05-16 00:49:19.685 | INFO     | app.main:lifespan:74 - Kapatiliyor...
+2026-05-16 00:49:22.875 | INFO     | app.main:lifespan:79 - Kapatma tamamlandi
+2026-05-16 00:49:23.068 | INFO     | app.main:lifespan:37 - Stock RAG Bot başlatiliyor...
+2026-05-16 00:49:23.068 | INFO     | app.main:lifespan:38 - ChromaDB: localhost:8001 | Ollama: http://localhost:11434 | Model: qwen2.5:7b
+2026-05-16 00:49:23.068 | INFO     | app.main:lifespan:59 - Zamanlayici başlatildi — ingestion saati: 08:00 (Pzt-Cum)
+2026-05-16 00:49:23.390 | INFO     | app.main:lifespan:70 - Telegram bot polling başlatildi
+2026-05-16 00:49:47.459 | INFO     | app.main:lifespan:74 - Kapatiliyor...
+2026-05-16 00:49:47.652 | INFO     | app.main:lifespan:79 - Kapatma tamamlandi
+2026-05-16 00:49:47.845 | INFO     | app.main:lifespan:37 - Stock RAG Bot başlatiliyor...
+2026-05-16 00:49:47.845 | INFO     | app.main:lifespan:38 - ChromaDB: localhost:8001 | Ollama: http://localhost:11434 | Model: qwen2.5:7b
+2026-05-16 00:49:47.846 | INFO     | app.main:lifespan:59 - Zamanlayici başlatildi — ingestion saati: 08:00 (Pzt-Cum)
+2026-05-16 00:49:48.145 | INFO     | app.main:lifespan:70 - Telegram bot polling başlatildi
+2026-05-16 00:50:03.189 | INFO     | app.main:lifespan:74 - Kapatiliyor...
+2026-05-16 00:50:03.368 | INFO     | app.main:lifespan:79 - Kapatma tamamlandi
+2026-05-16 00:50:03.572 | INFO     | app.main:lifespan:37 - Stock RAG Bot başlatiliyor...
+2026-05-16 00:50:03.573 | INFO     | app.main:lifespan:38 - ChromaDB: localhost:8001 | Ollama: http://localhost:11434 | Model: qwen2.5:7b
+2026-05-16 00:50:03.573 | INFO     | app.main:lifespan:59 - Zamanlayici başlatildi — ingestion saati: 08:00 (Pzt-Cum)
+2026-05-16 00:50:03.891 | INFO     | app.main:lifespan:70 - Telegram bot polling başlatildi
+2026-05-16 00:52:56.764 | INFO     | app.vectorstore.client:get_chroma_client:24 - [chroma] Initializing HTTP client: localhost:8001
+2026-05-16 00:52:56.810 | INFO     | app.vectorstore.client:get_chroma_client:35 - [chroma] HTTP client ready
+2026-05-16 00:52:56.812 | INFO     | app.vectorstore.client:get_chroma_collection:60 - [chroma] Collection 'financial_bulletins_m3' ready — 17 documents
+2026-05-16 00:52:56.925 | INFO     | app.vectorstore.embeddings:_load_model:52 - [embeddings] Loading model: BAAI/bge-m3 (device=cuda)
+2026-05-16 00:52:59.646 | INFO     | app.vectorstore.embeddings:_load_model:54 - [embeddings] Model loaded — dim=1024, device=cuda
+2026-05-16 00:52:59.761 | INFO     | app.rag.chain:query_analysis:246 - [rag] query='Bugünkü Sabah Stratejisi bülteninde hangi şirket ve kurumlar' | stock=None | sabah_overview=True | chunks=16
+2026-05-16 00:53:37.234 | INFO     | app.rag.chain:query_analysis:246 - [rag] query='türkiye sigorta' | stock=None | sabah_overview=False | chunks=6
+2026-05-16 00:53:57.825 | INFO     | app.rag.chain:query_analysis:246 - [rag] query='meditera' | stock=None | sabah_overview=False | chunks=6
+2026-05-16 00:57:57.349 | INFO     | app.main:lifespan:74 - Kapatiliyor...
+2026-05-16 00:57:57.533 | INFO     | app.main:lifespan:79 - Kapatma tamamlandi
