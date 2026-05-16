@@ -35,7 +35,7 @@ def get_llm(model: Optional[str] = None, num_predict: int = 1024) -> ChatOllama:
     return ChatOllama(
         base_url=_settings.ollama_base_url,
         model=model or _settings.ollama_model,
-        temperature=0.1,
+        temperature=0.3,
         num_predict=num_predict,
         top_p=0.9,
         format="json",
